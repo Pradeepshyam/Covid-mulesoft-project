@@ -1,0 +1,11 @@
+%dw 2.0
+
+type auto_15153226_da5a_4901_9914_0f623f480201_Input_Payload = {|
+  country: String, 
+  totalCases: Number, 
+  positiveCases: Number, 
+  recoveredCases: Number, 
+  deathCases: Number, 
+  invalidCases: Number
+|}
+
